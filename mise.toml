@@ -1,7 +1,7 @@
 [tools]
 "github:crate-ci/committed" = "latest"
 "cargo:resvg" = { version = "0.47.0", features = ["text", "system-fonts", "memmap-fonts", "raster-images"] }
-aube = "1.29.1"
+aube = "v1.41.0"
 dprint = "latest"
 node = "lts"
 pitchfork = "latest"
