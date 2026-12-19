@@ -16,7 +16,7 @@ const sourceEntries = [
   "committed.toml",
   "dprint.json",
   "docs",
-  "lefthook.yml",
+  "hk.pkl",
   "mise.toml",
   "package.json",
   "public",

@@ -1,16 +1,17 @@
 [tools]
 "github:crate-ci/committed" = "latest"
 "cargo:resvg" = { version = "0.47.0", features = ["text", "system-fonts", "memmap-fonts", "raster-images"] }
-actionlint = "1.7.12"
 aube = "1.29.1"
 dprint = "latest"
-gitleaks = "latest"
-lefthook = "latest"
 node = "lts"
 pitchfork = "latest"
+arbitre = "3.1.0"
+shellcheck = "0.12.0"
+hk = "2.17.0"
+betterleaks = "2.0.3"
 
 [hooks]
-postinstall = "lefthook install"
+postinstall = "hk install --mise"
 
 [tasks.fmt]
 description = "Formats all supported files"
@@ -124,4 +125,4 @@ run = "aube run typecheck"
 
 [tasks.workflow-check]
 description = "Checks GitHub Actions workflows"
-run = "actionlint"
+run = "arbitre"
